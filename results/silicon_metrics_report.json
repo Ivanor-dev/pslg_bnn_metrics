@@ -1,0 +1,15 @@
+{
+  "n_silicon": 1000,
+  "crop_size": 148,
+  "kid_x1e3_mean": 40.34,
+  "kid_x1e3_std": 4.81,
+  "fid": 61.77,
+  "lpips_global_mean": 0.237,
+  "lpips_global_std": 0.0764,
+  "lpips_intra_mean": 0.2316,
+  "s1_ms_mean": 35.96,
+  "s2_ms_mean": 1875.85,
+  "total_ms_mean": 1911.8,
+  "total_ms_std": 3.89,
+  "fps_mean": 0.523
+}
